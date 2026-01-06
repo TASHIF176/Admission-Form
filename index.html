@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Admission Form</title>
+
+    <Marquee behavior="scroll" direction="left" scrollamount="10" style="background-color: #333; color: #fff; padding: 10px; font-size: 16px;">
+        Welcome to Warsi Public School Admission Form. Please fill out the form carefully. Once submitted, changes cannot be made. Thank you!
+
+    </Marquee>
+
+<style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif
+        }
+
+        body{
+            background-color: #98efe1;
+        }
+
+        .content{
+            text-align:
+            display:
+            position: relative;
+           
+        }
+
+        form{
+            display: flex;
+			flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            background-color: #eeeeee;
+            padding: 20px 30px;
+            overflow: hidden;
+            width: 345px;
+            border-radius: 15px;
+            top: 10px;
+            border: 1px solid rgb(141, 141, 141);
+            top: 30px;
+            position: relative;
+            
+            
+            
+
+        }
+        label{
+            /* left: -90px; */
+            text-align: left;
+            margin: 10px;
+            position: relative;
+        }
+
+        input{
+            padding: 10px 15px;
+            width: 320px;
+            margin-bottom: 0px;
+            border-radius: 6px;
+            border: 1px solid rgb(119, 119, 119);
+            display: flex;
+            position: relative;
+           
+            
+        }
+
+        .click{
+            margin: 10px;
+            background-color: rgb(4, 162, 4);
+            color: #fff;
+            border: none;
+            font-size: 15px;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 6px;
+            margin: 5px;
+            width: 346px;
+            cursor: pointer;
+
+        }
+
+        .click:hover{
+            background-color: rgb(5, 134, 5);
+        }
+
+        textarea{
+            padding: 10px 15px;
+            width: 322px;
+            height: 50px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            border: 1px solid rgb(122, 121, 121);
+            position: relative;
+
+        }
+
+        .line{
+            font-size: 10px;
+            color: rgb(33, 33, 33);
+            margin: 6px;
+        }
+	
+	</style>
+</head>
+<body>
+	    <center>
+        <form method="post" action="" name="product" id="product">
+            <h1>Warsi Public School</h1>
+            <p style="font-size: 20px;">Admission Form</p>
+            
+            <label for="First Name">First Name*</label>
+            <input type="text" name="First Name" placeholder="Enter Your First Name" required>
+            <label for="Middle Name">Middle Name*</label>
+            <input type="text" name="Middle Name" placeholder="Enter Your Middle Name" >
+            <label for="Last Name">Last Name*</label>
+            <input type="text" name="Last Name" placeholder="Enter Your Last Name" required>
+
+            <label for="Gender">Gender*</label>
+            <input type="text" name="Gender" placeholder="Enter Your Gender" required>
+
+            <label for="Category">Category*</label>
+            <input type="text" name="Category" placeholder="Enter Your Category" required>
+
+            <label for="DOB">Date of Birth*</label>
+            <input type="date" name="DOB" required>
+
+            <label for="Class">Class*</label>
+            <select name="Class" required style="padding: 10px 15px; width: 320px; margin-bottom: 0px; border-radius: 6px; border: 1px solid rgb(119, 119, 119);">
+                <option value="Nursery">Nursery</option>
+                <option value="LKG">LKG</option>
+                <option value="UKG">UKG</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>
+
+            <label for="Father Name">Father Name*</label>
+            <input type="text" name="Father Name" placeholder="Enter Your Father Name" required>
+
+            <label for="Father Occupation">Father Occupation*</label>
+            <input type="text" name="Father Occupation" placeholder="Enter Your Father Occupation" required>
+
+            <label for="Mother Name">Mother Name*</label>
+            <input type="text" name="Mother Name" placeholder="Enter Your Mother Name" required>
+
+            <label for="Mother Occupation">Mother Occupation*</label>
+            <input type="text" name="Mother Occupation" placeholder="Enter Your Mother Occupation" required>
+
+            <label for="Contact No">Contact No*</label>
+            <input type="text" name="Contact No" placeholder="Enter Your Contact Number" required>
+
+            <label for="Address">Address</label>
+            <input type="text" name="Address" placeholder="Enter Your Address" required>
+
+            <label for="Email">Email*</label>
+            <input type="text" name="Email" placeholder="Enter Your Email" required>
+
+            <label for="Last School Name">Last School Name*</label>
+            <input type="text" name="Last School Name" placeholder="Enter Your Last School Name" required>
+
+            <label for="Last School Address">Last School Address*</label>
+            <textarea name="Last School Address" id="" cols="30" rows="10" placeholder="Enter Your Last School Address" required></textarea>
+
+            <button class="click">Submit &#10132;</button>
+            
+            <p style="  font-size: 10px; color: rgb(33, 33, 33); margin: 6px;">Warsi Public School Aligarh</p>
+
+        </form>
+        </center>
+      
+    </div>
+
+</br>
+</br>
+
+    <footer style="background-color: #333; color: #fff; text-align: center; padding: 20px; margin-top: 20px; font-size: 14px;">
+        <p>&copy; 2024 Warsi Public School Aligarh. All rights reserved.</p>
+        <p>Our Website: warsischool.com | Email: warsips@gmail.com | Phone: +91-9319736578, +91-8630055381</p>
+    </footer>
+
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzpOnbcb_6viCog5HFJ5sg5g9UpJjYP9JZdkeTI8bwYUuJRvVvkQezIEVPFb92xxegSXQ/exec'
+        const form = document.forms['product']
+      
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => alert("Thank you! your form is submitted successfully." ))
+            .then(() => {  window.location.reload(); })
+            .catch(error => console.error('Error!', error.message))
+        })
+      </script>
+    <br>
+</body>
+</html>
+
